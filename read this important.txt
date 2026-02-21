@@ -1,0 +1,4 @@
+- this is a mini and a demo project and i creat this project for a mini celebrate for ramdan mounth
+and the beta whill realesed in another time
+- if you want to start the app directly open the "dist" folder you will find the project exe file
+- this project whill created in python programming language
